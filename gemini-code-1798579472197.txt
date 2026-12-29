@@ -1,0 +1,7 @@
+novra-store/
+├── index.html
+├── package.json
+├── vite.config.js
+├── NoirStoreApp.jsx   <-- انسخه كما هو من تبويب NoirStoreApp.jsx في المحرر
+└── src/
+    └── main.jsx
